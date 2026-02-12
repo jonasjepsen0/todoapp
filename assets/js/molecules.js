@@ -19,3 +19,12 @@ export const headerGroup = (className = "") => {
     return elm
 }
 
+import { ul, li } from "./atoms.js"
+
+export const listGroup = (className = "") => {
+    const elm = ul(className)
+    elm.append(
+        li()
+    )
+    return elm
+}

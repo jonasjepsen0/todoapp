@@ -52,6 +52,12 @@ export const form = (className = "") => {
     return elm
 }
 
+export const ul = (className = "") => {
+    const elm = document.createElement("ul")
+    elm.className = className
+    return elm
+}
+
 export const li = (className = "") => {
     const elm = document.createElement("li")
     elm.className = className
