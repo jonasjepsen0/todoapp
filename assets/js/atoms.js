@@ -57,3 +57,9 @@ export const li = (className = "") => {
     elm.className = className
     return elm
 }
+
+export const p = (className = "") => {
+    const elm = document.createElement("p")
+    elm.className = className
+    return elm
+}
