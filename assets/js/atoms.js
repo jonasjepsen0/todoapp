@@ -69,3 +69,9 @@ export const p = (className = "") => {
     elm.className = className
     return elm
 }
+
+export const fieldset = (className = "") => {
+    const elm = document.createElement("fieldset")
+    elm.className = className
+    return elm
+}

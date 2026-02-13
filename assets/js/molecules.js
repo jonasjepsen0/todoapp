@@ -1,9 +1,10 @@
-import { form, label, input } from "./atoms.js"
+import { fieldset, form, label, input } from "./atoms.js"
 
-export const formGroup = (className = "") => {
-    const elm = form(className)
+export const formGroup = (text, className = "") => {
+    const elm = fieldset(className)
     elm.append(
-        label(),
+        form(),
+        label(text),
         input()
     )
     return elm
@@ -11,10 +12,10 @@ export const formGroup = (className = "") => {
 
 import { header, h1 } from "./atoms.js"
 
-export const headerGroup = (className = "") => {
+export const headerGroup = (text, className = "") => {
     const elm = header(className)
     elm.append(
-        h1()
+        h1(text)
     )
     return elm
 }
